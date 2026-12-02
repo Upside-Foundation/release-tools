@@ -1,0 +1,124 @@
+{
+  "proposal_id": 1,
+  "commit": {
+    "signed_header": {
+      "header": {
+        "version": {
+          "block": "11"
+        },
+        "chain_id": "upside_61879-1",
+        "height": "166",
+        "time": "2026-10-30T15:35:15.59492388Z",
+        "last_block_id": {
+          "hash": "1E9196E74F4B4BB487A615562BBF9283ECFB6BB7A19BC090581D972B34669BB6",
+          "parts": {
+            "total": 1,
+            "hash": "7A3A02809888958FD9107161980C26CB7272E5E986B48C80BA0CE4F134FC3DEC"
+          }
+        },
+        "last_commit_hash": "E63CA27EF064EB098DC72602C13C26F7992571F924F7611EB92C78458A451463",
+        "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "validators_hash": "E2470FC3F8D67D5F34B04A42222E70C0B953465FF73E2CDD69BD99932C8B0097",
+        "next_validators_hash": "E2470FC3F8D67D5F34B04A42222E70C0B953465FF73E2CDD69BD99932C8B0097",
+        "consensus_hash": "7D0B88F8835DB6E92EC4E959CCD9324052C68794BC42567CFA45FB176ED6679A",
+        "app_hash": "F5D9D464BB0EEDB2A2685C83996632DA7744B2522FE5456116B2745526F6CA2A",
+        "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "proposer_address": "5016A58228CBAA6166EA63F34F2296DD7232E7BD"
+      },
+      "commit": {
+        "height": "166",
+        "round": 0,
+        "block_id": {
+          "hash": "37BC1852E9A802F53D6DEDFB768DACDEBC7C8DBCA8C45D2B04FECDB12D95D987",
+          "parts": {
+            "total": 1,
+            "hash": "8AF0021B49811595BC60299004FA6FC0F4F72C1BF117130A708D94EFEB6AA565"
+          }
+        },
+        "signatures": [
+          {
+            "block_id_flag": 2,
+            "validator_address": "5016A58228CBAA6166EA63F34F2296DD7232E7BD",
+            "timestamp": "2026-10-30T15:35:16.409533256Z",
+            "signature": "FmkKayEG4+SAGCoBpvBjnCTIrWakk0qwsgTdhSIRh/Bzvhm08xGqjsImQNbpQ4dFf5Ln00BenHg9ieY4v+ijCQ=="
+          },
+          {
+            "block_id_flag": 2,
+            "validator_address": "91D87D0B6D0264378AD42429933D1846645CC61F",
+            "timestamp": "2026-10-30T15:35:16.409693839Z",
+            "signature": "+KfEj9TjGkmbTy6aD6SM9g8evn4n3nujEwHjpRYVt91UDBXaGgzmFfbfUNvWGtI6XTWlWpV+kgzZNByTHmWRAw=="
+          },
+          {
+            "block_id_flag": 2,
+            "validator_address": "C0EB2683730A86F7CE25B193AFFBC1531E324F1F",
+            "timestamp": "2026-10-30T15:35:16.409363506Z",
+            "signature": "e+oxrlf+VBxga/2n1tG4w9Fcgly1VwXKYmkeVeVO9ygPrsBYTOpzpw7CPjW/5slx83jiAY6+1Fpf0gQHhjR5BQ=="
+          }
+        ]
+      }
+    },
+    "canonical": false
+  },
+  "validators": {
+    "block_height": "166",
+    "validators": [
+      {
+        "address": "5016A58228CBAA6166EA63F34F2296DD7232E7BD",
+        "pub_key": {
+          "type": "tendermint/PubKeyEd25519",
+          "value": "NAdcat1XBSmeQVBBjdVhAtN+F8nQYJYlNUp1eL5MFMw="
+        },
+        "voting_power": "1000",
+        "proposer_priority": "-2000"
+      },
+      {
+        "address": "91D87D0B6D0264378AD42429933D1846645CC61F",
+        "pub_key": {
+          "type": "tendermint/PubKeyEd25519",
+          "value": "Agq/fcOlGraZAZq+4mMdArO/HqE5foHL8ZKF8hgwz8E="
+        },
+        "voting_power": "1000",
+        "proposer_priority": "1000"
+      },
+      {
+        "address": "C0EB2683730A86F7CE25B193AFFBC1531E324F1F",
+        "pub_key": {
+          "type": "tendermint/PubKeyEd25519",
+          "value": "2pQ7dBcd9czzVLS3PDc8mX/9eHVsxCFIxhs+FB2l70c="
+        },
+        "voting_power": "1000",
+        "proposer_priority": "1000"
+      }
+    ],
+    "count": "3",
+    "total": "3"
+  },
+  "query": {
+    "response": {
+      "code": 0,
+      "log": "",
+      "info": "",
+      "index": "0",
+      "key": "AAAAAAAAAAAB",
+      "value": "CAES2AEKKi9jb3Ntb3MudXBncmFkZS52MWJldGExLk1zZ1NvZnR3YXJlVXBncmFkZRKpAQopdXAxMGQwN3kyNjVnbW11dnQ0ejB3OWF3ODgwam5zcjcwMGp3aDhtejgSfAoWcmVsZWFzZS1hc3N1cmFuY2UtdGVzdBILCICSuMOY/v///wEYoI0GIlF1cHNpZGUtcmVsZWFzZS8xIDdkNjY0ZGVmNWNlMGFhOTE4YjY3MGZmYWIyOWVhZTcwOTdhODVkNWYzYjU0NTg4NzU0MjRiNTQyYzgwZjg0NjEYAyIhChYzMDAwMDAwMDAwMDAwMDAwMDAwMDAwEgEwGgEwIgEwKgwIqvGS1wYQgbTWxQEyDAii8pLXBhCBtNbFAToOCgNhdXASBzIwMDAwMDBCDAiq8ZLXBhCBtNbFAUoMCLbxktcGEIG01sUBUlF1cHNpZGUtcmVsZWFzZS8xIDdkNjY0ZGVmNWNlMGFhOTE4YjY3MGZmYWIyOWVhZTcwOTdhODVkNWYzYjU0NTg4NzU0MjRiNTQyYzgwZjg0NjFaGlVwc2lkZSBzb2Z0d2FyZSB1cGdyYWRlIHYxYkNJc29sYXRlZCBjb21wb25lbnQgcmVsZWFzZSBhc3N1cmFuY2UgdGVzdDsgbm8gcHJvZHVjdGlvbiBhdXRob3JpdHkuail1cDF1NDlmZ3hmY2NqODJ1c3Y3NGNtajc3cmtsanVyNHJhOTZ0ZzVwZnAB",
+      "proofOps": {
+        "ops": [
+          {
+            "type": "ics23:iavl",
+            "key": "AAAAAAAAAAAB",
+            "data": "Cv0FCgkAAAAAAAAAAAESqwQIARLYAQoqL2Nvc21vcy51cGdyYWRlLnYxYmV0YTEuTXNnU29mdHdhcmVVcGdyYWRlEqkBCil1cDEwZDA3eTI2NWdtbXV2dDR6MHc5YXc4ODBqbnNyNzAwandoOG16OBJ8ChZyZWxlYXNlLWFzc3VyYW5jZS10ZXN0EgsIgJK4w5j+////ARigjQYiUXVwc2lkZS1yZWxlYXNlLzEgN2Q2NjRkZWY1Y2UwYWE5MThiNjcwZmZhYjI5ZWFlNzA5N2E4NWQ1ZjNiNTQ1ODg3NTQyNGI1NDJjODBmODQ2MRgDIiEKFjMwMDAwMDAwMDAwMDAwMDAwMDAwMDASATAaATAiATAqDAiq8ZLXBhCBtNbFATIMCKLyktcGEIG01sUBOg4KA2F1cBIHMjAwMDAwMEIMCKrxktcGEIG01sUBSgwItvGS1wYQgbTWxQFSUXVwc2lkZS1yZWxlYXNlLzEgN2Q2NjRkZWY1Y2UwYWE5MThiNjcwZmZhYjI5ZWFlNzA5N2E4NWQ1ZjNiNTQ1ODg3NTQyNGI1NDJjODBmODQ2MVoaVXBzaWRlIHNvZnR3YXJlIHVwZ3JhZGUgdjFiQ0lzb2xhdGVkIGNvbXBvbmVudCByZWxlYXNlIGFzc3VyYW5jZSB0ZXN0OyBubyBwcm9kdWN0aW9uIGF1dGhvcml0eS5qKXVwMXU0OWZneGZjY2o4MnVzdjc0Y21qNzdya2xqdXI0cmE5NnRnNXBmcAEaCwgBGAEgASoDAAIoIisIARIEAgRcIBohIB1GNJyUqMh0GU/Q+OAXLw7SdFd7zSWgkxphD1y9Hd+ZIiwIARIFBAjMASAaISCVoaIDizQ9C/9RZYnLVin5TiutLLugBA6gVQULDB7A1iIsCAESBQYOyAIgGiEg+7QPQLUBBff4TELncZLEdXqRy41OVeoQBSyEbxNCfqQiLAgBEgUIFMgCIBohIMAwKfezWU/UogwA09kgEc/oDuhZf9U5Lw7GLgcy3mQ1"
+          },
+          {
+            "type": "ics23:simple",
+            "key": "Z292",
+            "data": "CvsBCgNnb3YSIE2RF21YSX5fqytS/m3nEzLoQUtOHrRCvxGclqWxLSZfGgkIARgBIAEqAQAiJwgBEgEBGiBbLNp5leUI3QuwZQUSGyU2Q/SVBsyow636t9k3ei306yIlCAESIQF+NsUTBU55/sxPY0md2A3Z01VmVP+e8LZaGEYCbSqenCInCAESAQEaINYSGXEXDqQd4d3DQ5GhuWQgwJ985iVYdE9Hy7uAlklKIiUIARIhAbPS6CMaySjJenadexBAKKpPnl+o17ogKrTkSvwg5HOuIicIARIBARogo9N1+zqIF/n+lCPUYlz8HE19qQHMxY++Nr7i0NWwhnY="
+          }
+        ]
+      },
+      "height": "165",
+      "codespace": ""
+    }
+  },
+  "observed_at": "2026-10-30T15:35:16Z"
+}

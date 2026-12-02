@@ -1,0 +1,28 @@
+name: Release tools
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262
+        with:
+          persist-credentials: false
+      - uses: actions/setup-go@40f1582b2485089dde7abd97c1529aa768e1baff
+        with:
+          go-version: "1.26.10"
+          cache: false
+      - name: Build the relay and test both modules
+        env:
+          GOWORK: "off"
+          GOTOOLCHAIN: local
+        run: |
+          test -z "$(gofmt -l govmerge releaseverify releasestatus)"
+          go build -mod=readonly -o "$RUNNER_TEMP/govmerge" ./govmerge
+          go vet -mod=readonly ./...
+          go test -mod=readonly -count=1 ./govmerge/...
+          go test -mod=readonly -race -count=1 -timeout=5m ./releaseverify/...
+          go test -mod=readonly -run='^$' -fuzz='^FuzzManifest$' -fuzztime=10s -parallel=2 -timeout=45s ./releaseverify
+          (cd releasestatus && go test -mod=readonly -count=1 ./...)

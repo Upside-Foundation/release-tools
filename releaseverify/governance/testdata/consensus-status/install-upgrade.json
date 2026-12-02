@@ -1,0 +1,124 @@
+{
+  "proposal_id": 1,
+  "commit": {
+    "signed_header": {
+      "header": {
+        "version": {
+          "block": "11"
+        },
+        "chain_id": "upside_61879-1",
+        "height": "22",
+        "time": "2026-10-30T15:33:12.47516584Z",
+        "last_block_id": {
+          "hash": "BB54D4FCBBC0A4F998CA89501DFDD276C7F52A67B9BAF55C15BBF78CE28AB5E3",
+          "parts": {
+            "total": 1,
+            "hash": "F763F383B59BE354642EC19F911D963B8907FFBB223946F8B285F049959349FF"
+          }
+        },
+        "last_commit_hash": "7CC04D5C81C394E0F62A777A29278B95E89CC4B1100F540DFADF7E473D0A836E",
+        "data_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "validators_hash": "E2470FC3F8D67D5F34B04A42222E70C0B953465FF73E2CDD69BD99932C8B0097",
+        "next_validators_hash": "E2470FC3F8D67D5F34B04A42222E70C0B953465FF73E2CDD69BD99932C8B0097",
+        "consensus_hash": "7D0B88F8835DB6E92EC4E959CCD9324052C68794BC42567CFA45FB176ED6679A",
+        "app_hash": "54E5924352A354058935F3CA6104316861078BE8BF38C0011FE6D5A9B2B409E2",
+        "last_results_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "evidence_hash": "E3B0C44298FC1C149AFBF4C8996FB92427AE41E4649B934CA495991B7852B855",
+        "proposer_address": "5016A58228CBAA6166EA63F34F2296DD7232E7BD"
+      },
+      "commit": {
+        "height": "22",
+        "round": 0,
+        "block_id": {
+          "hash": "B9EA07CF9517D0DF9085BE6C7BA6297498BEE7BC5121D2899EEF29C5A9009B81",
+          "parts": {
+            "total": 1,
+            "hash": "97C3D9496B297492F471D4E2C34AEE46B35A0F0DDCE2164C4F0FAE31ECA3E103"
+          }
+        },
+        "signatures": [
+          {
+            "block_id_flag": 2,
+            "validator_address": "5016A58228CBAA6166EA63F34F2296DD7232E7BD",
+            "timestamp": "2026-10-30T15:33:13.390434799Z",
+            "signature": "7PRaIOBD3XBaDb9qEk7SQhcd43JUBCtGLXFb5pMjNrza3tSvy9Ubd2GlYi4snqutBkLbZatGx/wvg/XVrMGRAA=="
+          },
+          {
+            "block_id_flag": 2,
+            "validator_address": "91D87D0B6D0264378AD42429933D1846645CC61F",
+            "timestamp": "2026-10-30T15:33:13.390512007Z",
+            "signature": "/HpjlNNpBgPwWEscTV4pLUK5Z+HOpvqJPrLN2tUfSItlA3EFKTdzrZsu9Psv8xgfXemTKiN1jmhRuzxdBoqsBw=="
+          },
+          {
+            "block_id_flag": 2,
+            "validator_address": "C0EB2683730A86F7CE25B193AFFBC1531E324F1F",
+            "timestamp": "2026-10-30T15:33:13.488341507Z",
+            "signature": "CBzH/tKDyncJrtv/5wgHrdmuQ/toD72uA3iyk27K2ZgMhQCY90capmUNxp4RCj+bcpMAaP5cJKeBu/g+3RQwAA=="
+          }
+        ]
+      }
+    },
+    "canonical": false
+  },
+  "validators": {
+    "block_height": "22",
+    "validators": [
+      {
+        "address": "5016A58228CBAA6166EA63F34F2296DD7232E7BD",
+        "pub_key": {
+          "type": "tendermint/PubKeyEd25519",
+          "value": "NAdcat1XBSmeQVBBjdVhAtN+F8nQYJYlNUp1eL5MFMw="
+        },
+        "voting_power": "1000",
+        "proposer_priority": "-2000"
+      },
+      {
+        "address": "91D87D0B6D0264378AD42429933D1846645CC61F",
+        "pub_key": {
+          "type": "tendermint/PubKeyEd25519",
+          "value": "Agq/fcOlGraZAZq+4mMdArO/HqE5foHL8ZKF8hgwz8E="
+        },
+        "voting_power": "1000",
+        "proposer_priority": "1000"
+      },
+      {
+        "address": "C0EB2683730A86F7CE25B193AFFBC1531E324F1F",
+        "pub_key": {
+          "type": "tendermint/PubKeyEd25519",
+          "value": "2pQ7dBcd9czzVLS3PDc8mX/9eHVsxCFIxhs+FB2l70c="
+        },
+        "voting_power": "1000",
+        "proposer_priority": "1000"
+      }
+    ],
+    "count": "3",
+    "total": "3"
+  },
+  "query": {
+    "response": {
+      "code": 0,
+      "log": "",
+      "info": "",
+      "index": "0",
+      "key": "AAAAAAAAAAAB",
+      "value": "CAES2AEKKi9jb3Ntb3MudXBncmFkZS52MWJldGExLk1zZ1NvZnR3YXJlVXBncmFkZRKpAQopdXAxMGQwN3kyNjVnbW11dnQ0ejB3OWF3ODgwam5zcjcwMGp3aDhtejgSfAoWcmVsZWFzZS1hc3N1cmFuY2UtdGVzdBILCICSuMOY/v///wEYoI0GIlF1cHNpZGUtcmVsZWFzZS8xIDdkNjY0ZGVmNWNlMGFhOTE4YjY3MGZmYWIyOWVhZTcwOTdhODVkNWYzYjU0NTg4NzU0MjRiNTQyYzgwZjg0NjEYAyIhChYzMDAwMDAwMDAwMDAwMDAwMDAwMDAwEgEwGgEwIgEwKgwIqvGS1wYQgbTWxQEyDAii8pLXBhCBtNbFAToOCgNhdXASBzIwMDAwMDBCDAiq8ZLXBhCBtNbFAUoMCLbxktcGEIG01sUBUlF1cHNpZGUtcmVsZWFzZS8xIDdkNjY0ZGVmNWNlMGFhOTE4YjY3MGZmYWIyOWVhZTcwOTdhODVkNWYzYjU0NTg4NzU0MjRiNTQyYzgwZjg0NjFaGlVwc2lkZSBzb2Z0d2FyZSB1cGdyYWRlIHYxYkNJc29sYXRlZCBjb21wb25lbnQgcmVsZWFzZSBhc3N1cmFuY2UgdGVzdDsgbm8gcHJvZHVjdGlvbiBhdXRob3JpdHkuail1cDF1NDlmZ3hmY2NqODJ1c3Y3NGNtajc3cmtsanVyNHJhOTZ0ZzVwZnAB",
+      "proofOps": {
+        "ops": [
+          {
+            "type": "ics23:iavl",
+            "key": "AAAAAAAAAAAB",
+            "data": "CqAFCgkAAAAAAAAAAAESqwQIARLYAQoqL2Nvc21vcy51cGdyYWRlLnYxYmV0YTEuTXNnU29mdHdhcmVVcGdyYWRlEqkBCil1cDEwZDA3eTI2NWdtbXV2dDR6MHc5YXc4ODBqbnNyNzAwandoOG16OBJ8ChZyZWxlYXNlLWFzc3VyYW5jZS10ZXN0EgsIgJK4w5j+////ARigjQYiUXVwc2lkZS1yZWxlYXNlLzEgN2Q2NjRkZWY1Y2UwYWE5MThiNjcwZmZhYjI5ZWFlNzA5N2E4NWQ1ZjNiNTQ1ODg3NTQyNGI1NDJjODBmODQ2MRgDIiEKFjMwMDAwMDAwMDAwMDAwMDAwMDAwMDASATAaATAiATAqDAiq8ZLXBhCBtNbFATIMCKLyktcGEIG01sUBOg4KA2F1cBIHMjAwMDAwMEIMCKrxktcGEIG01sUBSgwItvGS1wYQgbTWxQFSUXVwc2lkZS1yZWxlYXNlLzEgN2Q2NjRkZWY1Y2UwYWE5MThiNjcwZmZhYjI5ZWFlNzA5N2E4NWQ1ZjNiNTQ1ODg3NTQyNGI1NDJjODBmODQ2MVoaVXBzaWRlIHNvZnR3YXJlIHVwZ3JhZGUgdjFiQ0lzb2xhdGVkIGNvbXBvbmVudCByZWxlYXNlIGFzc3VyYW5jZSB0ZXN0OyBubyBwcm9kdWN0aW9uIGF1dGhvcml0eS5qKXVwMXU0OWZneGZjY2o4MnVzdjc0Y21qNzdya2xqdXI0cmE5NnRnNXBmcAEaCwgBGAEgASoDAAIoIisIARIEAgQoIBohIObRmKnomhaw05VF7sV7efgz8uwFHAMha2LJ9on/hKsLIisIARIEBAgoIBohIHFq2MtiJ4p537pEv2YVoWVIHEyZElUIWHPkRbf2EGbR"
+          },
+          {
+            "type": "ics23:simple",
+            "key": "Z292",
+            "data": "CvsBCgNnb3YSID0YbimQwnSx0/RmjqmfzxIXBqDvJ4OuIJzXkKuEHrXuGgkIARgBIAEqAQAiJwgBEgEBGiBbLNp5leUI3QuwZQUSGyU2Q/SVBsyow636t9k3ei306yIlCAESIQEBZozwTPqDS/PUh5vvB8UxsRfUznnyNO40niOjWiowNyInCAESAQEaIB66fk02PV0osCDU32wAf4bONx012DADkefLC5rp22LIIiUIARIhAbxGZQcIekNxv+mq8EZhfIc5K6R72LKjwjWgyMVVeupCIicIARIBARogBM3TgbTK61ROmEEwjNAJppg6k2Ui2AiCX1XyLiBy+9A="
+          }
+        ]
+      },
+      "height": "21",
+      "codespace": ""
+    }
+  },
+  "observed_at": "2026-10-30T15:33:13Z"
+}

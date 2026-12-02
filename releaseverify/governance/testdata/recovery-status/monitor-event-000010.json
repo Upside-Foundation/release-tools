@@ -1,0 +1,1 @@
+{"schema":"upside-witness-event/1","sequence":10,"previous":"d6be6dfe3095f3b68833b054a02c08e7b56eabbc4c2b6e05d2e325e2c159eee0","observed_at":"2026-10-30T18:36:32.598368221Z","attempt":null,"outcome":{"result":"rejected","checkpoint":{"height":0,"hash":"","time":""},"collection":null,"reason":"collection rejected; no checkpoint accepted"},"resolution":null}
