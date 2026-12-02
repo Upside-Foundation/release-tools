@@ -1,0 +1,317 @@
+[
+  {
+    "name": "order4",
+    "key": "0000000000000000000000000000000000000000000000000000000000000000",
+    "canonical": true
+  },
+  {
+    "name": "order4-sign",
+    "key": "0000000000000000000000000000000000000000000000000000000000000080",
+    "canonical": true
+  },
+  {
+    "name": "identity",
+    "key": "0100000000000000000000000000000000000000000000000000000000000000",
+    "canonical": true
+  },
+  {
+    "name": "identity-sign",
+    "key": "0100000000000000000000000000000000000000000000000000000000000080",
+    "canonical": false
+  },
+  {
+    "name": "order8-a",
+    "key": "26e8958fc2b227b045c3f489f2ef98f0d5dfac05d3c63339b13802886d53fc05",
+    "canonical": true
+  },
+  {
+    "name": "order8-a-sign",
+    "key": "26e8958fc2b227b045c3f489f2ef98f0d5dfac05d3c63339b13802886d53fc85",
+    "canonical": true
+  },
+  {
+    "name": "order8-b",
+    "key": "c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac037a",
+    "canonical": true
+  },
+  {
+    "name": "order8-b-sign",
+    "key": "c7176a703d4dd84fba3c0b760d10670f2a2053fa2c39ccc64ec7fd7792ac03fa",
+    "canonical": true
+  },
+  {
+    "name": "order2",
+    "key": "ecffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": true
+  },
+  {
+    "name": "order2-sign",
+    "key": "ecffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-ed-7f",
+    "key": "edffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-ed-ff",
+    "key": "edffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-ee-7f",
+    "key": "eeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-ee-ff",
+    "key": "eeffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-ef-7f",
+    "key": "efffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-ef-ff",
+    "key": "efffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f0-7f",
+    "key": "f0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f0-ff",
+    "key": "f0ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f1-7f",
+    "key": "f1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f1-ff",
+    "key": "f1ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f2-7f",
+    "key": "f2ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f2-ff",
+    "key": "f2ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f3-7f",
+    "key": "f3ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f3-ff",
+    "key": "f3ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f4-7f",
+    "key": "f4ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f4-ff",
+    "key": "f4ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f5-7f",
+    "key": "f5ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f5-ff",
+    "key": "f5ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f6-7f",
+    "key": "f6ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f6-ff",
+    "key": "f6ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f7-7f",
+    "key": "f7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f7-ff",
+    "key": "f7ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f8-7f",
+    "key": "f8ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f8-ff",
+    "key": "f8ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f9-7f",
+    "key": "f9ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-f9-ff",
+    "key": "f9ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fa-7f",
+    "key": "faffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fa-ff",
+    "key": "faffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fb-7f",
+    "key": "fbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fb-ff",
+    "key": "fbffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fc-7f",
+    "key": "fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fc-ff",
+    "key": "fcffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fd-7f",
+    "key": "fdffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fd-ff",
+    "key": "fdffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fe-7f",
+    "key": "feffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-fe-ff",
+    "key": "feffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-ff-7f",
+    "key": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff7f",
+    "canonical": false
+  },
+  {
+    "name": "noncanonical-y-ff-ff",
+    "key": "ffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffffff",
+    "canonical": false
+  },
+  {
+    "name": "off-curve",
+    "key": "0200000000000000000000000000000000000000000000000000000000000000",
+    "canonical": true
+  },
+  {
+    "name": "mixed-base-torsion-1",
+    "key": "da99e28ba529cdde35a25fba9059e78ecaee239f99755b9b1aa4f65df00803e2",
+    "canonical": true
+  },
+  {
+    "name": "mixed-base-torsion-2",
+    "key": "5252cc0a7f208133b620acbd4537eba2a4123bf0a8c2e4f980c3b31bb69765ea",
+    "canonical": true
+  },
+  {
+    "name": "mixed-base-torsion-3",
+    "key": "98519eadf35b995233b51b5cd23e9cc5a28b639b5a4af0ec903cb960d81b7819",
+    "canonical": true
+  },
+  {
+    "name": "mixed-base-torsion-4",
+    "key": "9599999999999999999999999999999999999999999999999999999999999999",
+    "canonical": true
+  },
+  {
+    "name": "mixed-base-torsion-5",
+    "key": "13661d745ad63221ca5da0456fa618713511dc60668aa464e55b09a20ff7fc1d",
+    "canonical": true
+  },
+  {
+    "name": "mixed-base-torsion-6",
+    "key": "9bad33f580df7ecc49df5342bac8145d5bedc40f573d1b067f3c4ce449689a15",
+    "canonical": true
+  },
+  {
+    "name": "mixed-base-torsion-7",
+    "key": "55ae61520ca466adcc4ae4a32dc1633a5d749c64a5b50f136fc3469f27e487e6",
+    "canonical": true
+  },
+  {
+    "name": "mixed-negative-base-torsion-1",
+    "key": "55ae61520ca466adcc4ae4a32dc1633a5d749c64a5b50f136fc3469f27e48766",
+    "canonical": true
+  },
+  {
+    "name": "mixed-negative-base-torsion-2",
+    "key": "9bad33f580df7ecc49df5342bac8145d5bedc40f573d1b067f3c4ce449689a95",
+    "canonical": true
+  },
+  {
+    "name": "mixed-negative-base-torsion-3",
+    "key": "13661d745ad63221ca5da0456fa618713511dc60668aa464e55b09a20ff7fc9d",
+    "canonical": true
+  },
+  {
+    "name": "mixed-negative-base-torsion-4",
+    "key": "9599999999999999999999999999999999999999999999999999999999999919",
+    "canonical": true
+  },
+  {
+    "name": "mixed-negative-base-torsion-5",
+    "key": "98519eadf35b995233b51b5cd23e9cc5a28b639b5a4af0ec903cb960d81b7899",
+    "canonical": true
+  },
+  {
+    "name": "mixed-negative-base-torsion-6",
+    "key": "5252cc0a7f208133b620acbd4537eba2a4123bf0a8c2e4f980c3b31bb697656a",
+    "canonical": true
+  },
+  {
+    "name": "mixed-negative-base-torsion-7",
+    "key": "da99e28ba529cdde35a25fba9059e78ecaee239f99755b9b1aa4f65df0080362",
+    "canonical": true
+  }
+]
